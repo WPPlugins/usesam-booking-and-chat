@@ -1,0 +1,26 @@
+.usesambc-button {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	padding: 0 22px;
+	border-radius: 999px;
+	color: #fff;
+	font-weight: 600;
+	text-decoration: none;
+}
+.usesambc-button:hover,
+.usesambc-button:focus-visible {
+	color: #fff;
+	filter: brightness(1.08);
+}
+.usesambc-button:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+}
+.usesambc-float {
+	position: fixed;
+	left: 20px;
+	bottom: 20px;
+	z-index: 9998;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
